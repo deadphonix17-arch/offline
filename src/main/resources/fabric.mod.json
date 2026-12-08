@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "offlinegrowth",
+  "version": "${version}",
+  "name": "Offline Crop Catch-Up",
+  "description": "Crops advance while you're offline.",
+  "environment": "*",
+  "entrypoints": { "main": [ "com.example.offlinegrowth.OfflineGrowthMod" ] },
+  "depends": {
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabricloader": ">=0.18.0",
+    "fabric-api": "*"
+  }
+}
